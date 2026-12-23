@@ -1,0 +1,92 @@
+body{
+    background-color: black;
+    background-image: url("image/Kuuga\ logo.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    margin: 0px;
+    color: white;
+    
+}
+
+.top ul{
+    list-style-type: none;
+    padding: 0px;
+    overflow: hidden;
+}
+
+.top li{
+    float: right;
+    border-right: 1px solid white;
+}
+
+.top li a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+li a:hover{
+    background-color: white;
+    color: black;
+}
+
+.top{
+    width: 100%;
+}
+.left-image {
+    margin-right: 10px;
+}
+  
+.right-icons {
+    margin-left: auto;
+}
+
+.button{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.button img{
+    padding: 5px;
+}
+
+#mainImg{
+    float: right;
+    width: 1200px;
+    height: auto;
+}
+#mainImg img{
+    width: 100%;
+    height: auto;
+}
+.word img{
+    transform: scale(0.9);
+}
+.pagelist{
+    font-size: 25px;
+}
+
+.word div{
+    border-bottom: 1px solid white;
+    padding-left: 2%;
+}
+#searchInput {
+    margin-bottom: 20px;
+    width: 400px;
+    height: 30px;
+}
+.urlset li {
+    display: none;
+
+}
+.word img:hover{
+    transform: scale(1);
+}

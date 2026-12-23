@@ -1,0 +1,90 @@
+body{
+    background-image: url("image/Kuuga\ logo.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: contain;
+    margin: 0px;
+    background-color: whitesmoke;
+}
+
+.top{
+    width: 100%;
+    background-color: white;
+}
+
+.top ul{
+    list-style-type: none;
+    padding: 0px;
+    overflow: hidden;
+}
+
+.top a{
+    float: right;
+    border-left: 1px solid black;
+}
+
+.top li a{
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    color:black;
+    text-align: center;
+    font-weight: bold;
+}
+
+li a:hover{
+    background-color: gray;
+    color: white;
+}
+
+
+#searchInput {
+    margin-bottom: 20px;
+    width: 400px;
+    height: 30px;
+}
+.urlset li {
+    display: none;
+    
+}
+
+#user {
+    margin: 0;
+    background-color: gray;
+}
+
+.pagelist{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.product-block{
+    width: 225px;
+    height: 375px;
+    margin: 10px;
+    padding: 10px;
+    background-color: white;
+}
+
+.product-image{
+    width: 100%;
+    height: auto;
+}
+
+.product-block a{
+    text-decoration: none;
+    color:black;
+}
+
+.product-image-row{
+    width: 225px;
+    height: 230px;
+}
+
+.product-block p{
+    width: 220px;
+    height: 50px;
+    overflow: hidden;;
+}
+
